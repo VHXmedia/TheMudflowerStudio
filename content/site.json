@@ -48,7 +48,12 @@
       "price": 0,
       "status": "available",
       "description": "An artwork inspired by a mind that never seems to quiet down, and the feeling of experiencing the world differently.\n\nThrough this painting, I give shape to thoughts and emotions that are not always easy to understand. \n\nSometimes, what makes us feel different is also what makes us who we are.\n\n\nWith every original artwork, I include a personal letter, sharing the deeper story and meaning behind the painting.",
-      "photos": [],
+      "photos": [
+        "6f9008df1f75.jpg",
+        "992c9d09970a.jpg",
+        "8d89676bd178.jpg",
+        "17e1a490b6e9.jpg"
+      ],
       "video": null,
       "videoTitle": ""
     }
