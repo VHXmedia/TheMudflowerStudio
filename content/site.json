@@ -56,6 +56,51 @@
       ],
       "video": null,
       "videoTitle": ""
+    },
+    {
+      "n": 3,
+      "title": "A different kind of flow",
+      "medium": "Acrylic and texture past on canvas",
+      "size": "25x25",
+      "year": "2026",
+      "price": 250,
+      "status": "available",
+      "description": "A feeling of being somewhere between two different worlds. Between what feels familiar and what is still unknown between what wanting to understand and not knowing where to begin. Slowly stepping away from the familiar, finding my own direction and discovering more of who I am. Some feelings are hard to explain, but find their way into color, movement and form. \n\nWith every original artwork, I include a personal letter, sharing the story, meaning and emotions behind the painting.\n",
+      "photos": [
+        "2835edd7734d.jpg"
+      ],
+      "video": null,
+      "videoTitle": ""
+    },
+    {
+      "n": 4,
+      "title": "Uncertain Direction ",
+      "medium": "Acrylic and texture past on canvas ",
+      "size": "40x30",
+      "year": "2026",
+      "price": 250,
+      "status": "available",
+      "description": "Drifting somewhere between feeling everything and feeling nothing. A quiet moment, surrounded by thoughts and emotions that come and go. Asens of being caught between different sides of myself, never knowing what the next moment might bring. Step by step, I am drifting through the unknown, trying to find my own direction. \n\nWith every original artwork, I include a personal letter, sharing the story, meaning and emotions behind the painting.\n",
+      "photos": [
+        "fb48de28b907.jpg"
+      ],
+      "video": null,
+      "videoTitle": ""
+    },
+    {
+      "n": 5,
+      "title": "Suffering ",
+      "medium": "Acrylic and texture past on canvas ",
+      "size": "24x30",
+      "year": "2026",
+      "price": 250,
+      "status": "available",
+      "description": "A mind filled with darkness and overwhelming emotions. A mix of thoughts and feeling that are difficult to understand or control. Black represents the weight of my thoughts, while red reflects the intensity of what I feel beneath the surface. A silent battle within myself, filled with emotions I cannot always put into word. \n\nWith every original artwork, I include a personal letter, sharing the story, meaning and emotions behind the painting.\n",
+      "photos": [
+        "cf86b356afbe.jpg"
+      ],
+      "video": null,
+      "videoTitle": ""
     }
   ]
 }
